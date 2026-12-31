@@ -9,7 +9,7 @@ redirect_from:
 
 ## Internship
 
-* <span class="entry-row"><span class="entry-title">[**Clearwater Analytics, LLC.**](https://cwan.com){: .no-underline-black-link }</span> <span class="entry-meta">Jun. 2026 - Aug. 2026</span></span>
+* <span class="entry-row" id="clearwater-analytics"><span class="entry-title">[**Clearwater Analytics, LLC.**](https://cwan.com){: .no-underline-black-link }</span> <span class="entry-meta">Jun. 2026 - Aug. 2026</span></span>
   <span class="entry-row"><span class="entry-title">*Software Development Engineer*</span> <span class="entry-meta">New York, NY, United States</span></span>
   * **Built a FastAPI data service** that replaced Python-only access with REST APIs for internal financial data across application frameworks.
   * **Created a reusable backend foundation** with JWT authentication, entitlement checks, error handling, structured logging, and OpenAPI docs.
@@ -22,7 +22,7 @@ redirect_from:
   * **Prototyped AI agent workflows** in Dify using product-data RAG, knowledge bases, tool calling, MCP, and multi-agent orchestration.
   * **Translated AI concepts** into practical demos for university partners and WAIC 2025, including a configurable story-generation application.
 
-* <span class="entry-row"><span class="entry-title">[**AiMall Technology Co., Ltd.**](https://www.mall-ai.com/en/){: .no-underline-black-link }</span> <span class="entry-meta">Jun. 2024 - Aug. 2024</span></span>
+* <span class="entry-row" id="aimall"><span class="entry-title">[**AiMall Technology Co., Ltd.**](https://www.mall-ai.com/en/){: .no-underline-black-link }</span> <span class="entry-meta">Jun. 2024 - Aug. 2024</span></span>
   <span class="entry-row"><span class="entry-title">*Machine Learning Engineer*</span> <span class="entry-meta">Shenzhen, China</span></span>
   * **Built an AI surveillance platform** for natural-language video retrieval and voice-controlled camera operations. [[1]](#patent-1){: .in-site-indexing }
   * **Developed video search** that tracked people and converted key frames into searchable descriptions, achieving 95%+ retrieval accuracy.
@@ -31,7 +31,7 @@ redirect_from:
 
 ## Startup
 
-* <span class="entry-row"><span class="entry-title">[**AIJobTech, Ltd.**](https://www.linkedin.com/company/aijobtech-limited/){: .no-underline-black-link }</span> <span class="entry-meta">Mar. 2024 - Jul. 2025</span></span>
+* <span class="entry-row" id="aijobtech"><span class="entry-title">[**AIJobTech, Ltd.**](https://www.linkedin.com/company/aijobtech-limited/){: .no-underline-black-link }</span> <span class="entry-meta">Mar. 2024 - Jul. 2025</span></span>
   <span class="entry-row"><span class="entry-title">*Co-founder & CTO*</span> <span class="entry-meta">Hong Kong SAR</span></span>
   * **Co-founded and led a four-engineer team** to launch an AI platform that helped jobseekers improve resumes and discover opportunities.
   * **Built an AI resume workflow** with LangChain to parse uploaded CVs, assess 5 hiring criteria, and generate editable, job-specific rewrites.

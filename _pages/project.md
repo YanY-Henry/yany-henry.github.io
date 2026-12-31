@@ -15,12 +15,12 @@ redirect_from:
 
 ## Selected Projects
 
-* <span class="entry-row"><span class="entry-title">**AI-enabled Digital Health: Wearables & Hepatology**</span> <span class="entry-meta">Jan. 2026 - present</span></span>
+* <span class="entry-row" id="digital-health"><span class="entry-title">**AI-enabled Digital Health: Wearables & Hepatology**</span> <span class="entry-meta">Jan. 2026 - Dec. 2026</span></span>
   <span class="entry-row"><span class="entry-title">*Supervisor: [Prof. Deborah Estrin](https://tech.cornell.edu/people/deborah-estrin/) & [Prof. JP Pollak](https://tech.cornell.edu/people/jp-pollak/)*</span> <span class="entry-meta">New York, NY, USA</span></span>
-  * **Built a clinician-facing workbench** for liver-disease research, combining cohort analysis with longitudinal patient views.
-  * **Developed a data pipeline** converting raw wearable-device data into 9 standardized health-data schemas (OMH/IEEE).
-  * **Generated synthetic research data** by combining Synthea patient profiles with simulated wearable time series for platform development.
-  * **Developing predictive workflows** to discover digital biomarkers and forecast liver-disease progression and patient outcomes.
+  * **Built a clinician-facing workbench** for liver disease research, combining cohort analysis with longitudinal patient views.
+  * **Developed a data pipeline** to map raw Oura data to Open mHealth and IEEE formats.
+  * **Generated synthetic research data** by combining Synthea patient profiles with simulated wearable time series.
+  * **Prototyped a Jupyter notebook workflow** to extract speech features such as pitch and pauses from test recordings.
 
 * <span class="entry-row"><span class="entry-title">**Can AI Agent Fit in Human Society?** [[Slides 1](https://yany-henry.me/files/FinalYearProject2024_Slides.pdf)] [[Slides 2](https://yany-henry.me/files/FinalYearProject2025_Slides.pdf)]</span> <span class="entry-meta">Apr. 2024 - Aug. 2025</span></span>
   <span class="entry-row"><span class="entry-title">*Supervisor: [Prof. Michael R. Lyu](https://www.cse.cuhk.edu.hk/people/faculty/michael-rung-tsong-lyu/) & [Dr. Jen-tse Huang](https://penguinnnnn.github.io/index.html) ([ARISE](http://ariselab.cse.cuhk.edu.hk/){: .no-underline-black-link }@[CUHK](https://www.cuhk.edu.hk/english/index.html){: .no-underline-black-link })*</span> <span class="entry-meta">Hong Kong SAR</span></span>
